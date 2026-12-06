@@ -801,9 +801,9 @@ dependencies = [
 
 [[package]]
 name = "id3"
-version = "1.16.2"
+version = "1.17.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "472295f55960dd48e38c89442fa5d5423f5cf0ed2c665485be78e129231a39e9"
+checksum = "44febd8f23d10b940f3d1e90bc197696e5b2f585fff76083129f98b114cf1f08"
 dependencies = [
  "bitflags 2.9.0",
  "byteorder",
